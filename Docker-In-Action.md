@@ -123,8 +123,10 @@ docker help
 
 # Entrypoints
 
-<script src="https://gist.github.com/alirezaarzehgar/b911ee6469bb6dfa7ff2f3f65dfdede9.js"></script>
-
 <div dir="rtl">
 
-</dir>
+
+‫برای دیدن نمونه کد می‌توانید [اینجا](https://gist.github.com/alirezaarzehgar/b911ee6469bb6dfa7ff2f3f65dfdede9) را ببینید. 
+
+
+</div>
