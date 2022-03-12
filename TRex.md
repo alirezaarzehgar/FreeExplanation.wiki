@@ -7,7 +7,7 @@ URL="https://trex-tgn.cisco.com/trex/release/v${VERSION}.tar.gz"
 
 wget ${URL} --no-check-certificate --no-clobber
 tar xf $(basename ${URL})
-cd $(basename ${URL})
+cd v${VERSION}
 ```
 
 # install TRex client
